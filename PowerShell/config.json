@@ -1,0 +1,16 @@
+{
+  "hour_types": ["billable", "non-billable","weekend", "evening"],
+  "rules": [
+    {
+      "name" : "weekend",
+      "multiplier": 2.0
+    },
+    {
+      "name" : "evening",
+      "start_time": "18:00",
+      "end_time": "23:00",
+      "multiplier": 1.25
+    }
+  ],
+  "default_contracted_hours": 40
+}
